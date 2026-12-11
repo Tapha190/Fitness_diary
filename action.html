@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FitDiary - Дневник тренировок</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Шапка сайта -->
+    <header>
+        <div class="logo">
+            <img src="images/logo.png" alt="Логотип FitDiary">
+            <span>FitDiary</span>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Главная</a></li>
+                <li><a href="catalog.html">Каталог упражнений</a></li>
+                <li><a href="action.html">Добавить запись</a></li>
+                <li><a href="contacts.html">Контакты</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Основное содержимое -->
+    <main>
+        <h1>Добавить тренировку</h1>
+        <p>Заполните форму, чтобы сохранить результаты сегодняшней тренировки.</p>
+
+        <div class="action-layout">
+            <!-- Форма добавления -->
+            <section class="form-section">
+                <h2>Новая запись</h2>
+                <form action="#" method="POST" id="workout-form" novalidate>
+                    <div class="form-group">
+                        <label for="date">Дата тренировки:</label>
+                        <input type="date" id="date" name="date" required>
+                        <div class="error-message" id="error-date"></div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="exercise">Упражнение:</label>
+                        <select id="exercise" name="exercise" required>
+                            <option value="">Выберите упражнение...</option>
+                            <!-- Спина и руки -->
+                            <option value="1">Вертикальная тяга</option>
+                            <option value="2">Горизонтальная тяга</option>
+                            <option value="3">Жим от плеч с гантелями</option>
+                            <option value="4">Сгибание на трицепс</option>
+                            <option value="5">Сгибание на бицепс</option>
+                            <option value="7">Бабочка с гантелями полулежа</option>
+                            <!-- Ноги и ягодицы -->
+                            <option value="9">Ягодичный мост</option>
+                            <option value="10">Румынская тяга</option>
+                            <option value="11">Отведение в 3D ягодицы</option>
+                            <option value="12">Ягодичная гиперэкстензия</option>
+                            <option value="14">Жим ног</option>
+                            <option value="15">Сгибание ног</option>
+                            <option value="16">Приведение ног</option>
+                            <option value="17">Разведение ног</option>
+                            <!-- Кор и всё тело -->
+                            <option value="13">Выпады в шаге с гантелью</option>
+                            <option value="18">Отжимания</option>
+                            <option value="19">Подтягивания</option>
+                            <option value="20">Планка</option>
+                        </select>
+                        <div class="error-message" id="error-exercise"></div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="weight">Вес (кг):</label>
+                            <input type="number" id="weight" name="weight" min="0" step="0.5" placeholder="Например: 40">
+                            <div class="error-message" id="error-weight"></div>
+                        </div>
+                        <div class="form-group">
+                            <label for="sets">Подходы:</label>
+                            <input type="number" id="sets" name="sets" min="1" placeholder="3" required>
+                            <div class="error-message" id="error-sets"></div>
+                        </div>
+                        <div class="form-group">
+                            <label for="reps">Повторения:</label>
+                            <input type="number" id="reps" name="reps" min="1" placeholder="10" required>
+                            <div class="error-message" id="error-reps"></div>
+                        </div>
+                    </div>
+
+                    <button type="submit" class="btn-submit">Сохранить запись</button>
+                </form>
+            </section>
+
+            <!-- Сводка последних записей -->
+            <section class="summary-section">
+                <h2>Последние записи</h2>
+                <ul class="record-list" id="record-list">
+                 <!-- Сюда JavaScript будет вставлять записи из базы -->
+                </ul>
+            </section>
+        </div>
+    </main>
+
+    <!-- Подвал сайта -->
+    <footer>
+        <p>&copy; 2026 FitDiary. Все права защищены.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

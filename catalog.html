@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FitDiary - Дневник тренировок</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Шапка сайта -->
+    <header>
+        <div class="logo">
+            <img src="images/logo.png" alt="Логотип FitDiary">
+            <span>FitDiary</span>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Главная</a></li>
+                <li><a href="catalog.html">Каталог упражнений</a></li>
+                <li><a href="action.html">Добавить запись</a></li>
+                <li><a href="contacts.html">Контакты</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Основное содержимое -->
+    <main>
+        <h1>Каталог упражнений</h1>
+        <p>Полный список упражнений для составления вашей программы тренировок.</p>
+
+        <!-- Блок фильтрации (обновленные категории) -->
+        <div class="filters">
+            <button class="filter-btn active" data-filter="all">Все упражнения</button>
+            <button class="filter-btn" data-filter="upper">Спина и руки</button>
+            <button class="filter-btn" data-filter="lower">Ноги и ягодицы</button>
+        </div>
+
+        <!-- Поле поиска по названию -->
+        <div class="search-box">
+            <input type="text" id="search-input" placeholder="Поиск упражнения по названию...">
+        </div>
+
+        <!-- Сетка упражнений -->
+        <section class="exercise-grid" id="exercise-grid">
+            
+            <!-- 1 -->
+            <article class="exercise-item" data-category="upper" data-title="Вертикальная тяга">
+                <img src="images/pull.down3.jpg" alt="Вертикальная тяга">
+                <h3>Вертикальная тяга</h3>
+                <a href="item.html" class="btn-details">Подробнее</a>
+            </article>
+
+            <!-- 2 -->
+            <article class="exercise-item" data-category="upper" data-title="Горизонтальная тяга">
+                <img src="images/seated.row.jpg" alt="Горизонтальная тяга">
+                <h3>Горизонтальная тяга</h3>
+                <a href="item.html" class="btn-details">Подробнее</a>
+            </article>
+
+            <!-- 3 -->
+            <article class="exercise-item" data-category="upper" data-title="Жим от плеч с гантелями">
+                <img src="images/bicep.curls2.jpg" alt="Жим от плеч с гантелями">
+                <h3>Жим от плеч с гантелями</h3>
+                <a href="item.html" class="btn-details">Подробнее</a>
+            </article>
+
+            <!-- 4 -->
+            <article class="exercise-item" data-category="upper" data-title="Сгибание на трицепс">
+                <img src="images/tricep.curls.jpg" alt="Сгибание на трицепс">
+                <h3>Сгибание на трицепс</h3>
+                <a href="item.html" class="btn-details">Подробнее</a>
+            </article>
+
+            <!-- 5 -->
+            <article class="exercise-item" data-category="upper" data-title="Сгибание на бицепс">
+                <img src="images/bicep.curls3.jpg" alt="Сгибание на бицепс">
+                <h3>Сгибание на бицепс</h3>
+                <a href="item.html" class="btn-details">Подробнее</a>
+            </article>
+
+            <!-- 7 -->
+            <article class="exercise-item" data-category="upper" data-title="Бабочка с гантелями полулежа">
+                <img src="images/bicep.curls.jpg" alt="Бабочка с гантелями полулежа">
+                <h3>Бабочка с гантелями полулежа</h3>
+                <a href="item.html" class="btn-details">Подробнее</a>
+            </article>
+
+            <!-- 9 -->
+            <article class="exercise-item" data-category="lower" data-title="Ягодичный мост">
+                <img src="images/glute.bridges.jpg" alt="Ягодичный мост">
+                <h3>Ягодичный мост</h3>
+                <a href="item.html" class="btn-details">Подробнее</a>
+            </article>
+
+            <!-- 10 -->
+            <article class="exercise-item" data-category="lower" data-title="Румынская тяга">
+                <img src="images/rdl2.jpg" alt="Румынская тяга">
+                <h3>Румынская тяга</h3>
+                <a href="item.html" class="btn-details">Подробнее</a>
+            </article>
+
+            <!-- 11 -->
+            <article class="exercise-item" data-category="lower" data-title="Отведение в 3D ягодицы">
+                <img src="images/3D.jpg" alt="Отведение в 3D ягодицы">
+                <h3>Отведение в 3D ягодицы</h3>
+                <a href="item.html" class="btn-details">Подробнее</a>
+            </article>
+
+            <!-- 12 -->
+            <article class="exercise-item" data-category="lower" data-title="Ягодичная гиперэкстензия">
+                <img src="images/hyperex.jpg" alt="Ягодичная гиперэкстензия">
+                <h3>Ягодичная гиперэкстензия</h3>
+                <a href="item.html" class="btn-details">Подробнее</a>
+            </article>
+
+            <!-- 13 -->
+            <article class="exercise-item" data-category="core" data-title="Выпады в шаге с гантелью">
+                <img src="images/langes.jpg" alt="Выпады в шаге с гантелью">
+                <h3>Выпады в шаге с гантелью</h3>
+                <a href="item.html" class="btn-details">Подробнее</a>
+            </article>
+
+            <!-- 14 -->
+            <article class="exercise-item" data-category="lower" data-title="Жим ног">
+                <img src="images/leg.gym3.jpg" alt="Жим ног">
+                <h3>Жим ног</h3>
+                <a href="item.html" class="btn-details">Подробнее</a>
+            </article>
+
+            <!-- 15 -->
+            <article class="exercise-item" data-category="lower" data-title="Сгибание ног">
+                <img src="images/leg.curl.jpg" alt="Сгибание ног">
+                <h3>Сгибание ног</h3>
+                <a href="item.html" class="btn-details">Подробнее</a>
+            </article>
+
+            <!-- 16 -->
+            <article class="exercise-item" data-category="lower" data-title="Приведение ног">
+                <img src="images/adduction.jpg" alt="Приведение ног">
+                <h3>Приведение ног</h3>
+                <a href="item.html" class="btn-details">Подробнее</a>
+            </article>
+
+            <!-- 17 -->
+            <article class="exercise-item" data-category="lower" data-title="Разведение ног">
+                <img src="images/abduction.jpg" alt="Разведение ног">
+                <h3>Разведение ног</h3>
+                <a href="item.html" class="btn-details">Подробнее</a>
+            </article>
+
+            <!-- 18 -->
+            <article class="exercise-item" data-category="core" data-title="Отжимания">
+                <img src="images/push.up.jpg" alt="Отжимания">
+                <h3>Отжимания</h3>
+                <a href="item.html" class="btn-details">Подробнее</a>
+            </article>
+
+            <!-- 19 -->
+            <article class="exercise-item" data-category="core" data-title="Подтягивания">
+                <img src="images/pull.up.jpg" alt="Подтягивания">
+                <h3>Подтягивания</h3>
+                <a href="item.html" class="btn-details">Подробнее</a>
+            </article>
+
+            <!-- 20 -->
+            <article class="exercise-item" data-category="core" data-title="Планка">
+                <img src="images/plank.jpg" alt="Планка">
+                <h3>Планка</h3>
+                <a href="item.html" class="btn-details">Подробнее</a>
+            </article>
+
+        </section>
+    </main>
+
+    <!-- Подвал сайта -->
+    <footer>
+        <p>&copy; 2026 FitDiary. Все права защищены.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

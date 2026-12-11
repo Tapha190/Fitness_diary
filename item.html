@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FitDiary - Дневник тренировок</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Шапка сайта -->
+    <header>
+        <div class="logo">
+            <img src="images/logo.png" alt="Логотип FitDiary">
+            <span>FitDiary</span>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Главная</a></li>
+                <li><a href="catalog.html">Каталог упражнений</a></li>
+                <li><a href="action.html">Добавить запись</a></li>
+                <li><a href="contacts.html">Контакты</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Основное содержимое -->
+    <main class="exercise-page">
+        <!-- Хлебные крошки (навигация) -->
+        <nav class="breadcrumbs">
+            <a href="index.html">Главная</a> / 
+            <a href="catalog.html">Каталог</a> / 
+            <span>Румынская тяга</span>
+        </nav>
+
+        <div class="exercise-detail">
+            <!-- Левая колонка: Картинка -->
+            <div class="exercise-image">
+                <!-- Если картинка называется rdl2.jpg, поменяйте путь ниже -->
+                <img src="images/rdl2.jpg" alt="Румынская тяга с гантелями">
+            </div>
+
+            <!-- Правая колонка: Информация -->
+            <div class="exercise-info">
+                <h1>Румынская тяга</h1>
+                
+                <div class="characteristics">
+                    <h2>Характеристики</h2>
+                    <ul>
+                        <li><strong>Целевые мышцы:</strong> Бицепс бедра, ягодицы</li>
+                        <li><strong>Подходы:</strong> 3-4</li>
+                        <li><strong>Повторения:</strong> 10-12</li>
+                        <li><strong>Рабочий вес:</strong> 30-40 кг</li>
+                    </ul>
+                </div>
+
+                <div class="description">
+                    <h2>Описание</h2>
+                    <p>Румынская тяга — это базовое упражнение для развития задней поверхности бедра и ягодичных мышц. Выполняется со штангой или гантелями. Важно держать спину прямой и чувствовать натяжение в бицепсе бедра.</p>
+                </div>
+
+                <a href="action.html" class="btn-add-record">Добавить в дневник</a>
+            </div>
+        </div>
+    </main>
+
+    <!-- Подвал сайта -->
+    <footer>
+        <p>&copy; 2026 FitDiary. Все права защищены.</p>
+    </footer>
+
+    <!-- Подключаем скрипт (добавлено) -->
+    <script src="script.js"></script>
+</body>
+</html>

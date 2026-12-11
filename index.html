@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FitDiary - Дневник тренировок</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Шапка сайта -->
+    <header>
+        <div class="logo">
+            <img src="images/logo.png" alt="Логотип FitDiary">
+            <span>FitDiary</span>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Главная</a></li>
+                <li><a href="catalog.html">Каталог упражнений</a></li>
+                <li><a href="action.html">Добавить запись</a></li>
+                <li><a href="contacts.html">Контакты</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Основное содержимое -->
+    <main>
+        <h1>Дневник тренировок</h1>
+        <p>Удобный онлайн-сервис для отслеживания прогресса, записи рабочих весов и планирования тренировок. Для тех, кто нацелен на результат и хочет повысить эффективность</p>
+        
+        <!-- Блок с программами тренировок -->
+        <section class="featured">
+            <h2>Популярные направления</h2>
+            
+            <div class="cards-container">
+                <!-- Карточка 1 -->
+                <article class="card">
+                    <h3>День рук</h3>
+                    <img src="images/spanch.muscles.jpg" alt="Тренировка на руки">
+                    <a href="catalog.html?filter=upper" class="btn-details">Посмотреть программу</a>
+                </article>
+
+                <!-- Карточка 2 -->
+                <article class="card">
+                    <h3>День ног</h3>
+                    <img src="images/spanch.leg.jpg" alt="Тренировка на ноги">
+                    <a href="catalog.html?filter=lower" class="btn-details">Посмотреть программу</a>
+                </article>
+
+                <!-- Карточка 3 -->
+                <article class="card">
+                    <h3>Full Body</h3>
+                    <img src="images/sandy.body.jpg" alt="Тренировка на всё тело">
+                    <a href="catalog.html" class="btn-details">Посмотреть программу</a>                
+                </article>
+
+                <!-- Карточка 4 -->
+                <article class="card">
+                    <h3>Кардио</h3>
+                    <img src="images/patrick.run.jpg" alt="Кардио тренировка">
+                    <a href="item.html" class="btn-details">Посмотреть программу</a>
+                </article>
+
+                <!-- Карточка 5 -->
+                <article class="card">
+                    <h3>Растяжка</h3>
+                    <img src="images/squidward.gymn.jpg" alt="Растяжка">
+                    <a href="item.html" class="btn-details">Посмотреть программу</a>
+                </article>
+            </div>
+        </section>
+
+         <!-- Блок для вывода погоды (заполняется через JavaScript) -->
+        <section class="weather-widget" id="weather-widget">
+        </section>
+    </main>
+
+    <!-- Подвал сайта -->
+    <footer>
+        <p>&copy; 2026 FitDiary. Все права защищены.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
